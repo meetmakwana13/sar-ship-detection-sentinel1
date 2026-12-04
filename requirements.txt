@@ -1,0 +1,13 @@
+# Tested on Google Colab (Python 3.12, T4 GPU)
+ultralytics==8.4.67
+rasterio
+earthengine-api
+gdown
+scikit-image
+scipy
+py7zr
+reportlab
+matplotlib
+numpy
+pillow
+opencv-python-headless

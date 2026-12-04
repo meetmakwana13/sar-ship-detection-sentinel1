@@ -1,0 +1,74 @@
+{
+  "dataset": {
+    "name": "SSDD (official release)",
+    "split_rule": "file number ending 1 or 9 -> test",
+    "train": {
+      "images": 835,
+      "ships": 1863
+    },
+    "val": {
+      "images": 93,
+      "ships": 178
+    },
+    "test": {
+      "images": 232,
+      "ships": 546
+    }
+  },
+  "model": {
+    "architecture": "YOLOv8n",
+    "init": "yolov8n.pt",
+    "params_M": 3.01,
+    "epochs_run": 100,
+    "imgsz": 640,
+    "ultralytics": "8.4.67"
+  },
+  "ssdd_test_metrics": {
+    "split": "test",
+    "images": 232,
+    "ships": 546,
+    "precision": 0.9685,
+    "recall": 0.9569,
+    "f1": 0.9627,
+    "mAP50": 0.988,
+    "mAP50_95": 0.696
+  },
+  "sentinel1_scene": {
+    "product_id": "S1A_IW_GRDH_1SDV_20231006T112546_20231006T112611_050643_0619F5_E442",
+    "platform": "Sentinel-1A",
+    "mode": "IW",
+    "product_type": "GRD",
+    "resolution_class": "H",
+    "polarisation_code": "DV",
+    "start_utc": "2023-10-06T11:25:46Z",
+    "absolute_orbit": 50643,
+    "coverage_of_roi": 1,
+    "pass": "ASCENDING",
+    "relative_orbit": 171,
+    "source": "Google Earth Engine COPERNICUS/S1_GRD",
+    "band": "VV (dB)"
+  },
+  "sentinel1_inference": {
+    "tile": 320,
+    "overlap": 64,
+    "conf": 0.25,
+    "nms_iou": 0.3,
+    "land_threshold_db": -15.761209487915039,
+    "raw_tile_detections": 125,
+    "after_nms": 87,
+    "removed_land": 2,
+    "removed_nodata": 0,
+    "removed_too_long": 2,
+    "final_ships": 83
+  },
+  "domain_shift": {
+    "ssdd_median_gray": 29.0,
+    "s1_sea_median_gray": 28.0,
+    "ssdd_ship_len_model_px_median": 48.06320316205533,
+    "s1_ship_len_model_px_median": 37.886962890625,
+    "ssdd_test_conf_median": 0.8033538162708282,
+    "s1_conf_median": 0.7514984607696533,
+    "detections_rejected_on_land": 2,
+    "detections_rejected_too_long": 2
+  }
+}

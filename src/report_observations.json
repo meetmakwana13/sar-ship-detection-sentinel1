@@ -1,0 +1,8 @@
+[
+ "The dense anchorage in the north of the scene (about 1.28-1.34 N) is detected well. Nearly every bright vessel has a box, and the boxes follow the hull for both horizontal and vertical headings.",
+ "Bright sidelobe crosses around large vessels are not reported as separate ships. On the strongest targets, however, the box sometimes grows to include part of the cross (e.g. the centre of the 1.327 N, 104.073 E crop).",
+ "Ships moored at the jetty heads in the north-east (port area) merge with the pier structures. Two such detections exceeded 450 m and were rejected by the length filter, so some legitimately moored ships there are lost.",
+ "Only two detections fell on land (the Batam coast in the south and a coastal patch in the west); the land mask removed both. No false alarms were observed on the open-sea wind and current streaks.",
+ "Several faint point-like targets in the southern half of the scene are not detected at confidence 0.25. Without AIS data it cannot be confirmed whether they are small craft or clutter; small-vessel recall is the main open question.",
+ "Median detection confidence on Sentinel-1 (0.75) is slightly below that on SSDD test images (0.80), and 13 of the 83 detections have confidence below 0.5. Most of these low-confidence detections are small or faint targets."
+]

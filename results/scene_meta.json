@@ -1,0 +1,15 @@
+{
+  "product_id": "S1A_IW_GRDH_1SDV_20231006T112546_20231006T112611_050643_0619F5_E442",
+  "platform": "Sentinel-1A",
+  "mode": "IW",
+  "product_type": "GRD",
+  "resolution_class": "H",
+  "polarisation_code": "DV",
+  "start_utc": "2023-10-06T11:25:46Z",
+  "absolute_orbit": 50643,
+  "coverage_of_roi": 1,
+  "pass": "ASCENDING",
+  "relative_orbit": 171,
+  "source": "Google Earth Engine COPERNICUS/S1_GRD",
+  "band": "VV (dB)"
+}

@@ -1,0 +1,19 @@
+{
+  "train": {
+    "images": 835,
+    "ships": 1863
+  },
+  "val": {
+    "images": 93,
+    "ships": 178
+  },
+  "test": {
+    "images": 232,
+    "ships": 546
+  },
+  "box_long_px_percentiles": {
+    "p10": 16.0,
+    "p50": 36.0,
+    "p90": 106.0
+  }
+}

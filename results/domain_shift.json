@@ -1,0 +1,10 @@
+{
+  "ssdd_median_gray": 29.0,
+  "s1_sea_median_gray": 28.0,
+  "ssdd_ship_len_model_px_median": 48.06320316205533,
+  "s1_ship_len_model_px_median": 37.886962890625,
+  "ssdd_test_conf_median": 0.8033538162708282,
+  "s1_conf_median": 0.7514984607696533,
+  "detections_rejected_on_land": 2,
+  "detections_rejected_too_long": 2
+}
